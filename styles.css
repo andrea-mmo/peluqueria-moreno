@@ -1926,3 +1926,167 @@ a.quiz-link {
     font-size: 15px;
   }
 }
+
+/* Sorteo de Navidad (se oculta solo a partir del 22 de diciembre) */
+.promo-bar {
+  display: block;
+  background: #7A1F2B;
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.4;
+  padding: 10px 16px;
+  text-decoration: none;
+}
+
+.promo-bar:hover {
+  background: #651823;
+  color: #fff;
+}
+
+.sorteo {
+  position: relative;
+  overflow: hidden;
+  padding: 72px 0;
+  color: #FBEFE3;
+  background: radial-gradient(120% 120% at 20% 0%, #8A2535 0%, #5C1521 70%);
+}
+
+/* Luces de árbol: puntos dorados desenfocados */
+.sorteo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  filter: blur(1.2px);
+  background:
+    radial-gradient(circle at 8% 18%, rgba(255, 214, 140, 0.55) 0 5px, transparent 6px),
+    radial-gradient(circle at 14% 70%, rgba(255, 214, 140, 0.35) 0 9px, transparent 10px),
+    radial-gradient(circle at 30% 10%, rgba(255, 214, 140, 0.4) 0 7px, transparent 8px),
+    radial-gradient(circle at 52% 88%, rgba(255, 214, 140, 0.3) 0 6px, transparent 7px),
+    radial-gradient(circle at 72% 14%, rgba(255, 214, 140, 0.5) 0 5px, transparent 6px),
+    radial-gradient(circle at 88% 40%, rgba(255, 214, 140, 0.35) 0 10px, transparent 11px),
+    radial-gradient(circle at 93% 82%, rgba(255, 214, 140, 0.5) 0 6px, transparent 7px),
+    radial-gradient(circle at 60% 52%, rgba(255, 214, 140, 0.18) 0 14px, transparent 15px);
+}
+
+.sorteo-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 430px) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.sorteo-photo {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.45));
+}
+
+.sorteo-text p {
+  margin: 0 0 14px;
+}
+
+.sorteo-kicker {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #EBCB92;
+}
+
+.sorteo-text h2 {
+  margin: 0;
+  font-size: clamp(36px, 4.6vw, 56px);
+  line-height: 1.05;
+  color: #FFF6EC;
+}
+
+.sorteo-script {
+  display: block;
+  font-family: "Parisienne", cursive;
+  font-weight: 400;
+  font-size: 1.7em;
+  line-height: 1;
+  color: #EBCB92;
+  margin: 2px 0 18px;
+}
+
+.sorteo-lead {
+  font-size: 20px;
+}
+
+.sorteo strong {
+  color: #fff;
+}
+
+.sorteo .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.sorteo .btn-primary {
+  background: #EBCB92;
+  color: #4A1018;
+}
+
+.sorteo .btn-primary:hover {
+  background: #F4DDAE;
+  color: #4A1018;
+}
+
+.sorteo .btn-soft {
+  background: transparent;
+  color: #EBCB92;
+  border: 2px solid #EBCB92;
+}
+
+.sorteo .btn-soft:hover {
+  background: rgba(235, 203, 146, 0.15);
+  color: #F4DDAE;
+}
+
+.sorteo-fig {
+  margin: 0;
+}
+
+.sorteo-fig figcaption {
+  margin-top: 6px;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  opacity: 0.7;
+}
+
+@media (max-width: 820px) {
+  .sorteo {
+    padding: 48px 0 52px;
+  }
+
+  .sorteo-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .sorteo-fig {
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  .sorteo-text {
+    text-align: center;
+  }
+
+  .sorteo .actions {
+    justify-content: center;
+  }
+
+  .sorteo-kicker {
+    letter-spacing: 0.2em;
+  }
+}

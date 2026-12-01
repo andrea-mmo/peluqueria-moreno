@@ -78,6 +78,7 @@
 <body>
 
 <div class="strip">Señora · Caballero · Niño</div>
+<a class="promo-bar" href="#sorteo" data-sorteo-hasta="2026-12-22">🎄 Sorteo de Navidad: pregunta en el salón cómo participar · hasta el 21 de diciembre</a>
 
 <header class="site-header">
 <div class="container topbar">
@@ -122,6 +123,26 @@
       <div class="seal">
         <div class="seal-number">+40</div>
         <div class="seal-text">años de experiencia</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sorteo" id="sorteo" data-sorteo-hasta="2026-12-22" aria-labelledby="sorteo-titulo">
+    <div class="container sorteo-grid">
+      <figure class="sorteo-fig">
+        <img class="sorteo-photo" src="Imagenes/cesta-sorteo.webp" width="985" height="1020" alt="Cesta de Navidad del sorteo, con jamón, vino, aceite, queso y dulces, atada con un lazo burdeos" loading="lazy">
+        <figcaption>Imagen ilustrativa</figcaption>
+      </figure>
+      <div class="sorteo-text">
+        <p class="sorteo-kicker">Sorteo de nuestra Cesta de Navidad</p>
+        <h2 id="sorteo-titulo">¡Sorpresa de <span class="sorteo-script">Navidad!</span></h2>
+        <p class="sorteo-lead">Como cada año, sorteo una cesta de Navidad entre quienes confían en mí.</p>
+        <p>Gana la persona cuyo número coincida con las <strong>dos últimas cifras del primer premio</strong> de la Lotería de Navidad (22 de diciembre).</p>
+        <p><strong>Pregunta en el salón cómo participar.</strong> Puedes apuntarte hasta el 21 de diciembre.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/34653790166" target="_blank" rel="noopener" data-umami-event="WhatsApp sorteo">Pregúntame por WhatsApp</a>
+          <a class="btn btn-soft" href="https://instagram.com/peluqueriamorenovlc" target="_blank" rel="noopener" data-umami-event="Instagram sorteo">Síguenos en Instagram</a>
+        </div>
       </div>
     </div>
   </section>
@@ -744,6 +765,14 @@ carousel(document.querySelector('.review-track'), true);
     var section = document.getElementById(location.pathname.slice(1));
     if (section) section.scrollIntoView({ behavior: 'smooth' });
     else window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+<script>
+// El sorteo de Navidad se oculta solo a partir del 22 de diciembre
+(function () {
+  document.querySelectorAll('[data-sorteo-hasta]').forEach(function (el) {
+    if (new Date() >= new Date(el.dataset.sorteoHasta + 'T00:00:00')) { el.remove(); }
   });
 })();
 </script>
