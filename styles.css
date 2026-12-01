@@ -1987,6 +1987,8 @@ a.quiz-link {
 
 .sorteo-text p {
   margin: 0 0 14px;
+  /* Evita palabras sueltas en la última línea */
+  text-wrap: pretty;
 }
 
 .sorteo-kicker {
