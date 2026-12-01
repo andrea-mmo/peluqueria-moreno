@@ -2253,13 +2253,16 @@ a.quiz-link {
   .deco-luces { width: 60%; top: 2px; }
 }
 @media (max-width: 480px) {
-  .packs { padding-top: 86px; }
-  .packs-lead { font-size: 16px; margin-bottom: 26px; }
-  .pack { padding: 16px 10px 18px; }
-  .pack-box { height: 155px; padding: 38px 8px 8px; }
-  .pack-bow { width: 50px; height: 47px; margin-left: -25px; }
-  .pack-name { font-size: 28px; }
-  .pack-note { font-size: 13px; }
-  .packs .btn-primary { padding: 10px 12px; font-size: 14px; white-space: nowrap; line-height: 1.2; }
-  .pack-name { overflow-wrap: normal; }
+  .packs { padding-top: 86px; padding-bottom: 40px; }
+  .packs-lead { font-size: 16px; margin-bottom: 22px; }
+  .packs-grid { gap: 10px; }
+  .pack { padding: 12px 8px 14px; border-radius: 16px; }
+  .pack-tag { font-size: 10.5px; letter-spacing: 0.1em; white-space: nowrap; }
+  .pack-box { height: 118px; margin: 10px 0 8px; padding: 22px 6px 6px; border-radius: 12px; }
+  .pack-box::before { width: 16px; margin-left: -8px; }
+  .pack-bow { width: 46px; height: 43px; margin-left: -23px; }
+  .pack-name { font-size: 22px; line-height: 1.05; overflow-wrap: normal; }
+  .pack-note { font-size: 12px; line-height: 1.3; margin: 4px 0 10px; }
+  .packs .btn-primary { padding: 8px 10px; font-size: 13px; white-space: nowrap; line-height: 1.2; }
+}
 }
