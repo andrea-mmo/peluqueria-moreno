@@ -1945,6 +1945,16 @@ a.quiz-link {
   color: #fff;
 }
 
+/* Acceso rápido a los packs de Navidad desde el menú */
+.nav a.nav-regalos { color: var(--accent); font-weight: 700; }
+/* Con «Regalos» hay cinco enlaces: letra algo menor en móvil para que no se peguen */
+@media (max-width: 480px) {
+  .nav:has(.nav-regalos) { font-size: 14px; }
+}
+@media (max-width: 370px) {
+  .nav:has(.nav-regalos) { font-size: 12.5px; }
+}
+
 .sorteo {
   position: relative;
   overflow: hidden;
